@@ -13,8 +13,8 @@ License: MIT
 """
 
 # Version and build information
-__version__ = "1.0"
-__build_date__ = "December 30, 2025"
+__version__ = "1.2"
+__build_date__ = "February 23, 2026"
 __author__ = "Mark Oldham"
 
 # Standard library imports (Requirements 6.1, 6.2, 6.3)
@@ -114,6 +114,18 @@ def print_usage():
     """Print usage message for invalid arguments."""
     print("Usage: WaitKey <timeout_seconds>")
     print("  timeout_seconds: Positive integer specifying wait time in seconds")
+    print()
+    print("Exit Codes:")
+    print("  0   - Timeout expired (no valid key pressed)")
+    print("  2   - Invalid command line arguments")
+    print("  130 - Ctrl+C interrupt")
+    print("  32-126 - ASCII code of pressed printable character")
+    print()
+    print("Batch File Example:")
+    print("  WaitKey.exe 10")
+    print("  if %ERRORLEVEL%==0 echo Timeout expired")
+    print("  if %ERRORLEVEL%==130 echo User pressed Ctrl+C")
+    print("  if %ERRORLEVEL%==32 echo User pressed Space")
     print()
     print(f"Author: {__author__}")
     print(f"Version: {__version__}")
