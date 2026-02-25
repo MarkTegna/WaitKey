@@ -13,7 +13,7 @@ License: MIT
 """
 
 # Version and build information
-__version__ = "1.2"
+__version__ = "1.3"
 __build_date__ = "February 23, 2026"
 __author__ = "Mark Oldham"
 
